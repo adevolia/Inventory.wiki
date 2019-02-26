@@ -1,7 +1,7 @@
 | IP Address	|	Dev Owner	|	PV Owner   |	Purpose      
 | -----------|---------------|------------|------------|
 | 10.133.140.1 | | |		
-| 10.133.140.2 | ESXi |	AD/Switch |	
+| 10.133.140.2 | ESXi |	AD/Switch |
 | 10.133.140.3 | ESXi | |	
 | 10.133.140.4 | GIM / SAN Build Server| |		
 | 10.133.140.5 | | |		
