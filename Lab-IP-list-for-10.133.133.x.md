@@ -1,5 +1,5 @@
-|IP Address	|	Dev Owner	|	PV Owner |
-|-----------|---------------|------------|
+| IP Address	|	Dev Owner	|	PV Owner   |	Purpose      
+| -----------|---------------|------------|------------|
 | 10.133.133.1 | | |		
 | 10.133.133.2 | GIM / SAN Build Server| |		
 | 10.133.133.3 |	Santhosh | 	|
