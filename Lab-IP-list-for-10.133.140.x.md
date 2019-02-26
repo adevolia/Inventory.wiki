@@ -1,5 +1,5 @@
-| IP Address	|	Dev Owner	|	PV Owner |	Purpose
-| -----------|---------------|------------|
+| IP Address	|	Dev Owner	|	PV Owner   |	Purpose      
+| -----------|---------------|------------|------------|
 | 10.133.140.1 | | |		
 | 10.133.140.2 | ESXi |	AD/Switch |	
 | 10.133.140.3 | ESXi | |	
