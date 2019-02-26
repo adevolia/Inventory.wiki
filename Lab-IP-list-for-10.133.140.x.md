@@ -21,12 +21,12 @@
 | 10.133.140.19 |		ABHISHEK
 | 10.133.140.20 |		ABHISHEK
 | 10.133.140.21 | |	ESXi	Console Server | |
-| 10.133.140.22 | |		Phaninder |
-| 10.133.140.23 | |		Phaninder |
-| 10.133.140.24 | |		Phaninder |
-| 10.133.140.25 | |		Phaninder |
-| 10.133.140.26 | |		Phaninder |
-| 10.133.140.27 | |		Phaninder |
+| 10.133.140.22 | |		Phaninder | ESXI R610
+| 10.133.140.23 | |		Phaninder | ERS 3500
+| 10.133.140.24 | |		Phaninder | ERS-4800
+| 10.133.140.25 | |		Phaninder | IDE
+| 10.133.140.26 | |		Phaninder | Windows machine
+| 10.133.140.27 | |		Phaninder | Windows machine
 | 10.133.140.28 | |		 ABHISHEK |
 | 10.133.140.29 | |		     Guru |
 | 10.133.140.30 | |                 NITHYA|		
@@ -125,8 +125,8 @@
 | 10.133.140.123 | | |		
 | 10.133.140.124 | |		SANDBOX |
 | 10.133.140.125 | | |		
-| 10.133.140.126 | |		Phaninder |
-| 10.133.140.127 | |		Phaninder |
+| 10.133.140.126 | |		Phaninder | AD 2008 R2
+| 10.133.140.127 | |		Phaninder | IDE
 | 10.133.140.128 | | |		
 | 10.133.140.129 | | |		
 | 10.133.140.130 | | |		
@@ -193,9 +193,9 @@
 | 10.133.140.191 | |		Ranjith |
 | 10.133.140.192 | |		Ranjith |
 | 10.133.140.193 | | |		
-| 10.133.140.194 | |		Phaninder |
-| 10.133.140.195 | |		Phaninder |
-| 10.133.140.196 | |		Phaninder |
+| 10.133.140.194 | |		Phaninder |XMC
+| 10.133.140.195 | |		Phaninder |NAC
+| 10.133.140.196 | |		Phaninder |Analytics
 | 10.133.140.197 | | |		
 | 10.133.140.198 | |		Nehru |
 | 10.133.140.199 | |		Nehru |
