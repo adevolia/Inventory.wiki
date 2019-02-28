@@ -55,7 +55,7 @@
 | 10.133.133.53 |	ESXi | |	
 | 10.133.133.54 |	ESXi | |	
 | 10.133.133.55 |	ESXi | |	
-| 10.133.133.56 |	 |				Chinna, ERS Switch |
+| 10.133.133.56 |	 |				Chinna| ERS Switch |
 | 10.133.133.57 |	 |				SASIKANTH |
 | 10.133.133.58 |       Abhay| |		
 | 10.133.133.59 |       Abhay | |		
@@ -63,18 +63,18 @@
 | 10.133.133.61 |					ESXI
 | 10.133.133.62 |	 |				SASIKANTH |
 | 10.133.133.63 | | |		
-| 10.133.133.64 |	 |				Chinna, VMClient |
+| 10.133.133.64 |	 |				Chinna| VMClient |
 | 10.133.133.65 |	Srinivas | |	
 | 10.133.133.66 | Prathik| |		                XMC DEV
 | 10.133.133.67 | Kousthubha| |		                XMC DEV
 | 10.133.133.68 |	Ritesh | |	
 | 10.133.133.69 |	Santhosh | |	
 | 10.133.133.70 |	 |				SystemTestbed |
-| 10.133.133.71 |	 |				Chinna, WLAN 9100 |
-| 10.133.133.72 |	 |				Chinna , Chinna-AD-LDAP-DHCP-72  |
-| 10.133.133.73 | |					Chinna , Chinna-AD-LDAP-DHCP-73 |
-| 10.133.133.74 |	 |				Chinna , Chinna-AD-LDAP-DHCP-74 |
-| 10.133.133.75 | |					Chinna , Chinna-AD-LDAP-DHCP-74 |
+| 10.133.133.71 |	 |				Chinna| WLAN 9100 |
+| 10.133.133.72 |	 |				Chinna| Chinna-AD-LDAP-DHCP-72  |
+| 10.133.133.73 | |					Chinna| Chinna-AD-LDAP-DHCP-73 |
+| 10.133.133.74 |	 |				Chinna| Chinna-AD-LDAP-DHCP-74 |
+| 10.133.133.75 | |					Chinna| Chinna-AD-LDAP-DHCP-74 |
 | 10.133.133.76 | | |		
 | 10.133.133.77 | | |		
 | 10.133.133.78 | | |		
@@ -94,7 +94,7 @@
 | 10.133.133.92 | | |		
 | 10.133.133.93 | | |		
 | 10.133.133.94 | | |		
-| 10.133.133.95 | |					Chinna , Spirent Client RDC |
+| 10.133.133.95 | |					Chinna | Spirent Client RDC |
 | 10.133.133.96 | | |		
 | 10.133.133.97 | | |		
 | 10.133.133.98 | | |		
@@ -127,17 +127,17 @@
 | 10.133.133.125 |	 |				SASIKANTH |
 | 10.133.133.126 |	 |				SASIKANTH |
 | 10.133.133.127 | | |		
-| 10.133.133.128 |	 |				Chinna, Guest Manager |
+| 10.133.133.128 |	 |				Chinna| Guest Manager |
 | 10.133.133.129 |	 |				Chinna |
 | 10.133.133.130 |	 |				Giri Prasad |
 | 10.133.133.131 | | |		
 | 10.133.133.132 | | |		
 | 10.133.133.133 | | |		
 | 10.133.133.134 | | |		
-| 10.133.133.135 |	 |				Chinna, Ignition Server -1 |
-| 10.133.133.136 |	 |				Chinna, Ignition Server -2 |
-| 10.133.133.137 |	 |				Chinna, IAP Out |
-| 10.133.133.138 |	 |				Chinna, Purview |
+| 10.133.133.135 |	 |				Chinna| Ignition Server -1 |
+| 10.133.133.136 |	 |				Chinna| Ignition Server -2 |
+| 10.133.133.137 |	 |				Chinna| IAP Out |
+| 10.133.133.138 |	 |				Chinna| Purview |
 | 10.133.133.139 |	 |				Giri Prasad |
 | 10.133.133.140 |	 |				Giri Prasad |
 | 10.133.133.141 |	 |				Giri Prasad |
@@ -235,7 +235,7 @@
 | 10.133.133.233 | | |		
 | 10.133.133.234 | | |		
 | 10.133.133.235 | | |		
-| 10.133.133.236 |	 |				Chinna , INA |
+| 10.133.133.236 |	 |				Chinna | INA |
 | 10.133.133.237 | | |		
 | 10.133.133.238 | | |		
 | 10.133.133.239 | | |		
