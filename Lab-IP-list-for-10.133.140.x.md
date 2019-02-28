@@ -18,8 +18,8 @@
 | 10.133.140.16 |		|ABHISHEK| Automation RDP
 | 10.133.140.17 |		|GURU
 | 10.133.140.18 |		|shared Location
-| 10.133.140.19 |		|ABHISHEK
-| 10.133.140.20 |		|ABHISHEK
+| 10.133.140.19 |		|ABHISHEK| switch
+| 10.133.140.20 |		|ABHISHEK| Defender
 | 10.133.140.21 | |	ESXi	Console Server | |
 | 10.133.140.22 | |		Phaninder | ESXI R610
 | 10.133.140.23 | |		Phaninder | ERS 3500
