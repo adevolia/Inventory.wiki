@@ -6,20 +6,20 @@
 | 10.133.140.4 | GIM / SAN Build Server| |		
 | 10.133.140.5 | | |		
 | 10.133.140.6 | GIM / SAN Build Server | |		
-| 10.133.140.7 | |	ESXi	Phaninder |
+| 10.133.140.7 | |	Phaninder |ESXi	
 | 10.133.140.8 | |		GURU |
 | 10.133.140.9 | |	ESXi |	
-| 10.133.140.10 |		ABHISHEK
-| 10.133.140.11 |		ABHISHEK
-| 10.133.140.12 |		ABHISHEK
-| 10.133.140.13 |		ABHISHEK
-| 10.133.140.14 |		ABHISHEK
-| 10.133.140.15 |		ABHISHEK
-| 10.133.140.16 |		ABHISHEK
-| 10.133.140.17 |		GURU
-| 10.133.140.18 |		shared Location
-| 10.133.140.19 |		ABHISHEK
-| 10.133.140.20 |		ABHISHEK
+| 10.133.140.10 |		|ABHISHEK
+| 10.133.140.11 |		|ABHISHEK|ESXI
+| 10.133.140.12 |		|ABHISHEK| SWITCH
+| 10.133.140.13 |		|ABHISHEK| ESXI
+| 10.133.140.14 |		|ABHISHEK| SWITCH
+| 10.133.140.15 |		|ABHISHEK|ESXI
+| 10.133.140.16 |		|ABHISHEK| Automation RDP
+| 10.133.140.17 |		|GURU
+| 10.133.140.18 |		|shared Location
+| 10.133.140.19 |		|ABHISHEK
+| 10.133.140.20 |		|ABHISHEK
 | 10.133.140.21 | |	ESXi	Console Server | |
 | 10.133.140.22 | |		Phaninder | ESXI R610
 | 10.133.140.23 | |		Phaninder | ERS 3500
@@ -27,7 +27,7 @@
 | 10.133.140.25 | |		Phaninder | IDE
 | 10.133.140.26 | |		Phaninder | Windows machine
 | 10.133.140.27 | |		Phaninder | Windows machine
-| 10.133.140.28 | |		 ABHISHEK |
+| 10.133.140.28 | |		 ABHISHEK | Linux NAT machine
 | 10.133.140.29 | |		     Guru |
 | 10.133.140.30 | |                 NITHYA|		
 | 10.133.140.31 | ESXi | |	
@@ -103,7 +103,7 @@
 | 10.133.140.101 | | Kamal |		
 | 10.133.140.102 | |		Kamal |
 | 10.133.140.103 | | |		
-| 10.133.140.104 | |		ABHISHEK |
+| 10.133.140.104 | |		ABHISHEK | DNS SERVER
 | 10.133.140.105 |	Ritesh | |	
 | 10.133.140.106 | | Kamal |		
 | 10.133.140.107 | | Kamal |		
@@ -153,7 +153,7 @@
 | 10.133.140.151 | | |		
 | 10.133.140.152 | | |		
 | 10.133.140.153 | |		GURU |
-| 10.133.140.154 | |		ABHISHEK |
+| 10.133.140.154 | |		ABHISHEK | RDP
 | 10.133.140.155 | | |		
 | 10.133.140.156 |	BUILD Server | |	
 | 10.133.140.157 |	BUILD Server | |	
@@ -162,8 +162,8 @@
 | 10.133.140.160 |	BUILD Server | |	
 | 10.133.140.161 |	BUILD Server | |	
 | 10.133.140.162 |	BUILD Server | |	
-| 10.133.140.163 | |		ABHISHEK |
-| 10.133.140.164 | |		ABHISHEK |
+| 10.133.140.163 | |		ABHISHEK | ESXI
+| 10.133.140.164 | |		ABHISHEK | Switch
 | 10.133.140.165 | |		
 | 10.133.140.166 | | |		 
 | 10.133.140.167 | |		Ranjith |
@@ -213,7 +213,7 @@
 | 10.133.140.211 | | |		
 | 10.133.140.212 | | |		
 | 10.133.140.213 | | |		
-| 10.133.140.214 | |		ABHISHEK |
+| 10.133.140.214 | |		ABHISHEK | 
 | 10.133.140.215 | | |		
 | 10.133.140.216 | | |		
 | 10.133.140.217 | | |		
